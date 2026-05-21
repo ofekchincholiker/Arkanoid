@@ -43,13 +43,19 @@ Break all the blocks without letting the ball fall off the screen.
 
 ## Running the Game
 
-Requires Java and Apache Ant. Make sure `biuoop-1.4.jar` is in the project root.
+**Requirements:** Java JDK, Apache Ant
 
 ```bash
-ant run        # compile and run
-ant compile    # compile only
-ant clean      # delete compiled output
+git clone https://github.com/ofekchincholiker/Arkanoid.git
+cd Arkanoid
+ant run
 ```
+
+| Command | Description |
+|---------|-------------|
+| `ant run` | Compile and run |
+| `ant compile` | Compile only |
+| `ant clean` | Delete compiled output |
 
 ---
 
